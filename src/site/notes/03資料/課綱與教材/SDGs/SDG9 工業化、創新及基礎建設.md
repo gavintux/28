@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/03資料/課綱與教材/SDGs/SDG9 工業化、創新及基礎建設/","tags":["raw","sdgs"],"dg-note-properties":{"categories":["[[Sources]]"],"created":"2026-12-10","updated":"2026-12-10","status":"raw","description":"聯合國永續發展目標：SDG9 工業化、創新及基礎建設","tags":["raw","sdgs"]}}
+{"dg-publish":true,"permalink":"/03資料/課綱與教材/SDGs/SDG9 工業化、創新及基礎建設/","tags":["raw","sdgs"],"noteIcon":"","dg-note-properties":{"categories":["[[Sources]]"],"created":"2026-12-10","updated":"2026-12-10","status":"raw","description":"聯合國永續發展目標：SDG9 工業化、創新及基礎建設","tags":["raw","sdgs"]}}
 ---
 
 

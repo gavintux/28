@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/03資料/課綱與教材/SDGs/SDG17 多元夥伴關係/","tags":["raw","sdgs"],"dg-note-properties":{"categories":["[[Sources]]"],"created":"2026-12-10","updated":"2026-12-10","status":"raw","description":"聯合國永續發展目標：SDG17 多元夥伴關係","tags":["raw","sdgs"]}}
+{"dg-publish":true,"permalink":"/03資料/課綱與教材/SDGs/SDG17 多元夥伴關係/","tags":["raw","sdgs"],"noteIcon":"","dg-note-properties":{"categories":["[[Sources]]"],"created":"2026-12-10","updated":"2026-12-10","status":"raw","description":"聯合國永續發展目標：SDG17 多元夥伴關係","tags":["raw","sdgs"]}}
 ---
 
 

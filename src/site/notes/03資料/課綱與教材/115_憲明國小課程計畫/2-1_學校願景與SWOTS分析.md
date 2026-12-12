@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/03資料/課綱與教材/115_憲明國小課程計畫/2-1_學校願景與SWOTS分析/","tags":["campus/curriculum-plan"],"dg-note-properties":{"categories":["[[Campus]]","[[CurriculumPlan]]"],"created":"2026-12-10","updated":"2026-12-11","school_year":"115","school":"宜蘭縣憲明國小","description":"宜蘭縣憲明國小 115 學年度學校願景與 SWOTS 分析原始文件","tags":["campus/curriculum-plan"]}}
+{"dg-publish":true,"permalink":"/03資料/課綱與教材/115_憲明國小課程計畫/2-1_學校願景與SWOTS分析/","tags":["campus/curriculum-plan"],"noteIcon":"","dg-note-properties":{"categories":["[[Campus]]","[[CurriculumPlan]]"],"created":"2026-12-10","updated":"2026-12-11","school_year":"115","school":"宜蘭縣憲明國小","description":"宜蘭縣憲明國小 115 學年度學校願景與 SWOTS 分析原始文件","tags":["campus/curriculum-plan"]}}
 ---
 
 

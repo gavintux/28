@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/wiki/index/","tags":["wiki","moc"],"dg-note-properties":{"categories":["[[Wiki]]"],"type":["[[MOC]]"],"created":"2026-12-10","updated":"2026-12-11","deidentified":true,"description":"Campus × LLM-Wiki 全域知識地圖（MOC）：集中導覽所有去識別化教育智慧與個人概念條目","tags":["wiki","moc"]}}
+{"dg-publish":true,"permalink":"/wiki/index/","tags":["wiki","moc"],"noteIcon":"","dg-note-properties":{"categories":["[[Wiki]]"],"type":["[[MOC]]"],"created":"2026-12-10","updated":"2026-12-11","deidentified":true,"description":"Campus × LLM-Wiki 全域知識地圖（MOC）：集中導覽所有去識別化教育智慧與個人概念條目","tags":["wiki","moc"]}}
 ---
 
 
