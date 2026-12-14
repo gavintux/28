@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/03資料/課綱與教材/SDGs/SDG3 健康與福祉/","tags":["raw","sdgs"],"noteIcon":"","dg-note-properties":{"categories":["[[Sources]]"],"created":"2026-12-10","updated":"2026-12-10","status":"raw","description":"聯合國永續發展目標：SDG3 健康與福祉","tags":["raw","sdgs"]}}
+{"categories":["[[Sources]]"],"created":"2026-12-10","updated":"2026-12-11T09:36:45.029+08:00","status":"raw","description":"聯合國永續發展目標：SDG3 健康與福祉","tags":["raw","sdgs"],"dg-publish":true,"permalink":"/03資料/課綱與教材/SDGs/SDG3 健康與福祉/","dgPassFrontmatter":true,"dg-note-properties":{"categories":["[[Sources]]"],"created":"2026-12-10","updated":"2026-12-10","status":"raw","description":"聯合國永續發展目標：SDG3 健康與福祉","tags":["raw","sdgs"]}}
 ---
 
 

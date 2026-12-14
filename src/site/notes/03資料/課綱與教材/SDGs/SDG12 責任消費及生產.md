@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/03資料/課綱與教材/SDGs/SDG12 責任消費及生產/","tags":["raw","sdgs"],"noteIcon":"","dg-note-properties":{"categories":["[[Sources]]"],"created":"2026-12-10","updated":"2026-12-10","status":"raw","description":"聯合國永續發展目標：SDG12 責任消費及生產","tags":["raw","sdgs"]}}
+{"categories":["[[Sources]]"],"created":"2026-12-10","updated":"2026-12-11T09:37:50.382+08:00","status":"raw","description":"聯合國永續發展目標：SDG12 責任消費及生產","tags":["raw","sdgs"],"dg-publish":true,"permalink":"/03資料/課綱與教材/SDGs/SDG12 責任消費及生產/","dgPassFrontmatter":true,"dg-note-properties":{"categories":["[[Sources]]"],"created":"2026-12-10","updated":"2026-12-10","status":"raw","description":"聯合國永續發展目標：SDG12 責任消費及生產","tags":["raw","sdgs"]}}
 ---
 
 

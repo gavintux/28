@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/03資料/課綱與教材/SDGs/SDG8 合適的工作及經濟成長/","tags":["raw","sdgs"],"noteIcon":"","dg-note-properties":{"categories":["[[Sources]]"],"created":"2026-12-10","updated":"2026-12-10","status":"raw","description":"聯合國永續發展目標：SDG8 合適的工作及經濟成長","tags":["raw","sdgs"]}}
+{"categories":["[[Sources]]"],"created":"2026-12-10","updated":"2026-12-11T09:37:18.905+08:00","status":"raw","description":"聯合國永續發展目標：SDG8 合適的工作及經濟成長","tags":["raw","sdgs"],"dg-publish":true,"permalink":"/03資料/課綱與教材/SDGs/SDG8 合適的工作及經濟成長/","dgPassFrontmatter":true,"dg-note-properties":{"categories":["[[Sources]]"],"created":"2026-12-10","updated":"2026-12-10","status":"raw","description":"聯合國永續發展目標：SDG8 合適的工作及經濟成長","tags":["raw","sdgs"]}}
 ---
 
 

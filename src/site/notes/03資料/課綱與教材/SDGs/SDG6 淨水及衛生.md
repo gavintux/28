@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/03資料/課綱與教材/SDGs/SDG6 淨水及衛生/","tags":["raw","sdgs"],"noteIcon":"","dg-note-properties":{"categories":["[[Sources]]"],"created":"2026-12-10","updated":"2026-12-10","status":"raw","description":"聯合國永續發展目標：SDG6 淨水及衛生","tags":["raw","sdgs"]}}
+{"categories":["[[Sources]]"],"created":"2026-12-10","updated":"2026-12-11T09:37:04.810+08:00","status":"raw","description":"聯合國永續發展目標：SDG6 淨水及衛生","tags":["raw","sdgs"],"dg-publish":true,"permalink":"/03資料/課綱與教材/SDGs/SDG6 淨水及衛生/","dgPassFrontmatter":true,"dg-note-properties":{"categories":["[[Sources]]"],"created":"2026-12-10","updated":"2026-12-10","status":"raw","description":"聯合國永續發展目標：SDG6 淨水及衛生","tags":["raw","sdgs"]}}
 ---
 
 
