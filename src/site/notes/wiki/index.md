@@ -1,5 +1,5 @@
 ---
-{"categories":["[[Wiki]]"],"type":["[[MOC]]"],"created":"2026-12-10","updated":"2026-12-14T12:01:22.060+08:00","deidentified":true,"description":"Campus × LLM-Wiki 全域知識地圖（MOC）：集中導覽所有去識別化教育智慧與個人概念條目","tags":["wiki","moc"],"dg-home":false,"dg-publish":true,"permalink":"/wiki/index/","dgPassFrontmatter":true,"dg-note-properties":{"categories":["[[Wiki]]"],"type":["[[MOC]]"],"created":"2026-12-10","updated":"2026-12-14","deidentified":true,"description":"Campus × LLM-Wiki 全域知識地圖（MOC）：集中導覽所有去識別化教育智慧與個人概念條目","tags":["wiki","moc"]}}
+{"categories":["[[Wiki]]"],"type":["[[MOC]]"],"created":"2026-12-10","updated":"2026-12-16T12:47:55.208+08:00","deidentified":true,"description":"Campus × LLM-Wiki 全域知識地圖（MOC）：集中導覽所有去識別化教育智慧與個人概念條目","dg-home":false,"dg-publish":true,"permalink":"/wiki/index/","dgPassFrontmatter":true,"dg-note-properties":{"categories":["[[Wiki]]"],"type":["[[MOC]]"],"created":"2026-12-10","updated":"2026-12-16","deidentified":true,"description":"Campus × LLM-Wiki 全域知識地圖（MOC）：集中導覽所有去識別化教育智慧與個人概念條目"}}
 ---
 
 
@@ -59,7 +59,9 @@ filters:
     - file.ext == "md"
     - file.inFolder("wiki")
     - '!file.name.contains("Template")'
-    - file.tags.contains("campus/wisdom")
+    - note.categories.contains(link("Wiki"))
+    - 'file.basename != "index"'
+    - 'file.basename != "log"'
 properties:
   file.name:
     displayName: 智慧條目
